@@ -138,3 +138,12 @@ The p-value was less than 0.05. We reject the null hypothesis showing there is a
 **Hypothesis Testing Market Fish Versus Wild Fish Conclusion**
 
 The fish captured for use in markets is statistically different from the fish found in the wild. The consequence of this is that the work done following this hypothesis testing such as (Linear Regression and Prediction Pipeline) will not have a use case in the population of fish as a whole but only for fish found in fish markets similar to where Aung Pyae's fish market data was collected.
+> **Лабораторная работа №1: Разведочный анализ данных (EDA)**
+> Выполнил: Матвей Ануфриев, ПетрГУ, группа 22205
+>
+> **Результаты работы:**
+> * 📓 [Jupyter Notebook с кодом и графиками](notebooks/01-eda.ipynb)
+> * 📝 [Текстовый отчет по гипотезам](reports/lab01-report.md)
+> * 📊 [Автоматический HTML-отчет о качестве данных](reports/eda_auto_report.html)
+>
+> ---
