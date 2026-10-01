@@ -6,11 +6,14 @@ name = "pypi"
 [packages]
 dash = "*"
 dash-bootstrap-components = "*"
-pandas = "*"
 statsmodels = "*"
 gunicorn = "*"
+ipykernel = "*"
+pandas = "*"
+matplotlib = "*"
+seaborn = "*"
 
 [dev-packages]
 
 [requires]
-python_version = "3.7"
+python_version = "3.14"
